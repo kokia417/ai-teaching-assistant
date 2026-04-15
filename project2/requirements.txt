@@ -1,0 +1,9 @@
+openai
+streamlit
+matplotlib
+numpy
+pypandoc
+weasyprint
+markdown
+requests
+pyinstaller
